@@ -35,7 +35,7 @@
 
 ### 🖼️ Um pouco do que eu faço
 
-<p align="center"><img src="https://raw.githubusercontent.com/luckertsx/lucker-premium/main/prints/ramos-1.jpg" width="90%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/luckertsx/lucker-premium/main/print-ramos-1.jpg" width="90%"></p>
 
 ### 🛠️ Ferramentas
 
